@@ -1,0 +1,22 @@
+# Virtual environment
+myenv/
+.myenv/
+
+# Secret API keys (never push to GitHub)
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Qdrant database
+qdrant_db/
+collection/
+
+# IDE
+.vscode/
+# Qdrant local storage
+.lock
+meta.json
+*.sqlite
