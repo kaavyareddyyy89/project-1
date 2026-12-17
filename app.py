@@ -21,7 +21,7 @@ def load_retriever():
     return QdrantVectorStore.from_existing_collection(
         embedding=dense_embeddings,
         sparse_embedding=sparse_embeddings,
-        path=".",
+        path="./qdrant_db",
         collection_name="company_policy",
         retrieval_mode=RetrievalMode.HYBRID,
     )
